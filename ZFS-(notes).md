@@ -1,5 +1,4 @@
-Device Initialization
-=====================
+## Device Initialization
 
 ### GPT
 
@@ -23,26 +22,21 @@ Device Initialization
 * Create fresh MBR
 `parted mktable device msdos`
 
---------------------------------------------------
-
-
 ## Create partitions
 
-### GPT
-
-#### Not UEFI
+### GPT but not UEFI (BIOS)
 
 * Create BIOS boot partition (EF02) 2MB
 * Create BOOT partition (8300) 512MB ext4
 
-#### UEFI
+### GPT and UEFI
 
-##### GRUB
+#### GRUB Bootloader
 
 * Create EFI partition (EF00) 200MB fat32
 * Create BOOT partition (8300) 512MB ext4
 
-##### systemd-boot (aka gummiboot), rEFInd
+##### systemd-boot (aka gummiboot), rEFInd Bootloaders
 
 * Create a unique EFI/BOOT partition (EF00) 512MB fat32 
 
