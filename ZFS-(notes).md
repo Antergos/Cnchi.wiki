@@ -48,7 +48,52 @@ Device Initialization
 
 ### MBR
 
-TODO
+* Create BOOT partition 512MB ext4
 
-## Create ZFS (real stuff starts here!)
+## Create ZFS
 
+* Create a SOLARIS type partition with the rest of the disk
+
+* Create zfs pool named antergos
+
+`modprobe zfs`
+
+`zpool create -f -m /install antergos`
+
+* Set the mount point of the root filesystem
+
+`zfs set mountpoint=legacy antergos`
+
+* Create zfs vol swap
+
+`zfs create -V size -b sc_page_size -o primarycache=metadata -o checksum=off -o com.sun.auto-snapshot=false antergos/swap`
+
+* Set the bootfs property on the descendant root filesystem so the boot loader knows where to find the operating system.
+
+`zpool set bootfs=antergos antergos`
+
+* Export the pool
+
+`zpool export antergos`
+
+_Does not work (if I wait some time it does, maybe zfs is still working on something at this point?)_
+
+`zpool export -f antergos`
+
+_With force always works_
+
+* Reimport the pool
+
+`zpool import -d /dev/disk/by-id -R /install antergos`
+
+* Set the mount point of the filesystem
+
+`zfs set mountpoint=/ antergos`
+
+* Create zpool.cache file
+
+`zfs set cachefile=/etc/zfs/zpool.cache antergos`
+
+* Copy created cache file to destination
+`cp /etc/zfs/zpool.cache /install/etc/zfs/zpool.cache`
+  
