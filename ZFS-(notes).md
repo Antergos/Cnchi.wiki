@@ -52,7 +52,7 @@
 
 `modprobe zfs`
 
-`zpool create -f -m /install antergos`
+`zpool create -f -m /install antergos device`
 
 * Set the mount point of the root filesystem
 
