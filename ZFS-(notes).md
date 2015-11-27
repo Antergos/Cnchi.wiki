@@ -36,9 +36,9 @@
 * Create EFI partition (EF00) 200MB fat32
 * Create BOOT partition (8300) 512MB ext4
 
-##### systemd-boot (aka gummiboot), rEFInd Bootloaders
+#### systemd-boot (aka gummiboot), rEFInd Bootloaders
 
-* Create a unique EFI/BOOT partition (EF00) 512MB fat32 
+* Create an unique EFI/BOOT partition (EF00) 512MB fat32 
 
 ### MBR
 
