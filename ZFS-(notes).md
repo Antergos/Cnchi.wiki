@@ -86,7 +86,7 @@ _With force always works_
 
 * Create zpool.cache file
 
-`zfs set cachefile=/etc/zfs/zpool.cache antergos`
+`zpool set cachefile=/etc/zfs/zpool.cache antergos`
 
 * Copy created cache file to destination
 `cp /etc/zfs/zpool.cache /install/etc/zfs/zpool.cache`
