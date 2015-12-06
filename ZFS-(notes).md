@@ -60,7 +60,7 @@
 
 * Create zfs vol swap
 
-`zfs create -V size -b sc_page_size -o primarycache=metadata -o checksum=off -o com.sun.auto-snapshot=false antergos/swap`
+`zfs create -V size -b sc_page_size -o primarycache=metadata -o checksum=off -o com.sun:auto-snapshot=false antergos/swap`
 
 * Set the bootfs property on the descendant root filesystem so the boot loader knows where to find the operating system.
 
