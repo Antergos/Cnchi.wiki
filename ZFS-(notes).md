@@ -20,7 +20,7 @@
 `dd if=/dev/zero of=device bs=512 count=2048`
 
 * Create fresh MBR
-`parted mktable device msdos`
+`parted device mktable msdos`
 
 ## Create partitions
 
