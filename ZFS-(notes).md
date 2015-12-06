@@ -62,6 +62,9 @@
 
 `zfs create -V size -b sc_page_size -o primarycache=metadata -o checksum=off -o com.sun:auto-snapshot=false antergos/swap`
 
+Example:
+`zfs create -V 524288 -b 4096 -o primarycache=metadata -o checksum=off -o com.sun:auto-snapshot=false antergos/swap`
+
 * Set the bootfs property on the descendant root filesystem so the boot loader knows where to find the operating system.
 
 `zpool set bootfs=antergos antergos`
