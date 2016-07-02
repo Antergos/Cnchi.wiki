@@ -1,5 +1,3 @@
-## Installation Flow
-
 #### :cd: Boot Install Media
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  :arrow_down:
 #### :earth_americas: Select Language
