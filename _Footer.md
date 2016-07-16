@@ -1,1 +1,1 @@
-Copyright 2015 (c) Antergos
+&copy; 2016 Antergos
