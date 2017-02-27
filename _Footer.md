@@ -1,1 +1,1 @@
-&copy; 2016 Antergos
+&copy; 2017 Antergos
